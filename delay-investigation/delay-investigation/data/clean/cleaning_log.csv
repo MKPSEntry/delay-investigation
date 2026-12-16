@@ -1,0 +1,7 @@
+issue,rows affected,action
+Exact duplicate rows,187,Removed
+Test orders (ID starts with TEST),62,Removed
+Inconsistent pack station labels,1900,Standardised to 'Station N'
+Timestamps in DD/MM/YYYY format,13652,Converted to real timestamps
+Blank timestamp (step not recorded),541,Removed
+Timestamps out of order,130,Removed
